@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/masoudghanbarii/spiral/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/masoudghanbarii/spiral/ci.yml?branch=master&style=flat-square&label=ci" alt="CI status"></a>
+  <a href="https://github.com/masoudghanbarii/spiral/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/masoudghanbarii/spiral-archived/ci.yml?branch=master&style=flat-square&label=ci" alt="CI status"></a>
   <a href="https://www.npmjs.com/package/spiral"><img src="https://img.shields.io/npm/v/spiral?style=flat-square&label=npm" alt="npm version"></a>
   <a href="https://nodejs.org"><img src="https://img.shields.io/node/v/spiral?style=flat-square" alt="Node.js version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License: MIT"></a>
